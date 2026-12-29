@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 180" fill="none">
+  <defs>
+    <g id="tree" stroke="#5277df" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0-17C-46-15-19-91 0-92C22-91 47-15 0-17Z" fill="#b9dbfb"/>
+      <path d="M0 0V-66M0-44L-11-56M0-31L13-47"/>
+    </g>
+    <g id="bush" fill="#719bf2">
+      <path d="M-64 0Q-62-31-38-16C-31-58 13-54 18-25Q55-41 57 0"/>
+    </g>
+    <g id="wing" fill="#f5f8ff">
+      <path d="M0 0H160V88H0Z"/>
+      <path d="M9-10H149L160 0H0Z" fill="#93bbfa"/>
+      <path d="M-4 0H164V6H-4ZM0 43H160V48H0Z" fill="#d3e3ff"/>
+      <g fill="#8bb2ff">
+        <path d="M16 15H30V35H16ZM44 15H58V35H44ZM72 15H86V35H72ZM100 15H114V35H100ZM128 15H142V35H128Z"/>
+        <path d="M16 58H30V80H16ZM44 58H58V80H44ZM72 58H86V80H72ZM100 58H114V80H100ZM128 58H142V80H128Z"/>
+      </g>
+      <path d="M16 22H30M44 22H58M72 22H86M100 22H114M128 22H142M16 65H30M44 65H58M72 65H86M100 65H114M128 65H142"/>
+    </g>
+    <path id="bird" d="M0 0Q9-2 14 7Q18-1 29-3" stroke="#5376db" stroke-width="2.5" stroke-linecap="round"/>
+    <path id="cloud" d="M0 0H116M10 0Q11-20 33-15C38-48 83-50 86-21Q107-19 105 0" stroke="#f2bd54" fill="#fff8e5" stroke-width="2" stroke-linecap="round"/>
+  </defs>
+  <circle cx="955" cy="112" r="81" fill="#ffd05a"/>
+  <use href="#cloud" transform="translate(435 60) scale(.78)"/>
+  <use href="#cloud" transform="translate(1250 83)"/>
+  <use href="#bird" transform="translate(1078 35) rotate(-7)"/>
+  <use href="#bird" transform="translate(1123 17) scale(.7)"/>
+  <use href="#bird" transform="translate(1146 53) scale(.54)"/>
+  <path fill="#ffdf8c" d="M0 85Q110 40 240 113T535 105T890 136Q1020 153 1178 92C1266 59 1376 161 1600 36V180H0Z"/>
+  <path fill="#abcaf9" d="M0 137Q128 91 270 120T575 133L800 155L1120 120Q1255 152 1414 103T1600 112V180H0Z"/>
+  <path fill="#d6e7ff" d="M0 127Q132 171 268 145T603 142H1053Q1235 106 1365 145T1600 110V180H0Z"/>
+  <g stroke="#4169d9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 53C182 150 332 46 265 32C199 18 255 157 355 47" stroke-dasharray="6 9"/>
+    <path d="M324 28L400 4L374 67L356 43Z" fill="#fffdf6"/>
+    <path d="M356 43L400 4L346 38L347 59Z" fill="#5279eb"/>
+    <path d="M347 59L362 51"/>
+  </g>
+  <g stroke="#4067d0" stroke-width="2" stroke-linejoin="round">
+    <use href="#wing" x="586" y="94"/>
+    <use href="#wing" x="854" y="94"/>
+    <path d="M800 53V5M800 6Q813 1 834 8L832 24Q817 18 800 23Z" fill="#ffc73d"/>
+    <path d="M731 86L800 43L869 86V180H731Z" fill="#fff9e9"/>
+    <path d="M716 87L800 36L884 87H716ZM735 81H865L800 43Z" fill="#95b6ff"/>
+    <circle cx="800" cy="65" r="11" fill="#ffdb65"/>
+    <path d="M800 57V65L805 68" stroke-linecap="round"/>
+    <path d="M724 87H876V110H724Z" fill="#ffefbd"/>
+    <text x="800" y="103" fill="#254fd3" stroke="none" font-family="Arial,sans-serif" font-weight="bold" font-size="12" letter-spacing="1" text-anchor="middle">DECCAN INSTITUTE</text>
+    <path d="M773 174V144A27 27 0 0 1 827 144V174Z" fill="#a6c6ff"/>
+    <path d="M782 174V144A18 18 0 0 1 818 144V174Z" fill="#5279ea"/>
+    <path d="M800 126V175M782 144H818"/>
+    <path d="M739 110H750V172H739ZM850 110H861V172H850ZM724 170H876V176H724ZM717 176H883V182H717Z" fill="#d2e3ff"/>
+  </g>
+  <use href="#tree" transform="translate(105 180) scale(1.13)"/>
+  <use href="#tree" transform="translate(160 180) scale(.72)"/>
+  <use href="#tree" transform="translate(481 180) scale(.86)"/>
+  <use href="#tree" transform="translate(551 180) scale(1.26)"/>
+  <use href="#tree" transform="translate(1058 180) scale(1.09)"/>
+  <use href="#tree" transform="translate(1112 180) scale(.72)"/>
+  <use href="#tree" transform="translate(1420 180) scale(1.1)"/>
+  <use href="#tree" transform="translate(1484 180) scale(1.42)"/>
+  <use href="#bush" x="40" y="181"/>
+  <use href="#bush" transform="translate(212 181) scale(1 .6)"/>
+  <use href="#bush" transform="translate(400 181) scale(.86 .65)"/>
+  <use href="#bush" x="584" y="181"/>
+  <use href="#bush" transform="translate(676 181) scale(.84 .47)"/>
+  <use href="#bush" transform="translate(918 181) scale(.8 .51)"/>
+  <use href="#bush" x="1006" y="181"/>
+  <use href="#bush" transform="translate(1190 181) scale(1.2 .78)"/>
+  <use href="#bush" x="1384" y="181"/>
+  <use href="#bush" transform="translate(1550 181) scale(1.36)"/>
+</svg>
